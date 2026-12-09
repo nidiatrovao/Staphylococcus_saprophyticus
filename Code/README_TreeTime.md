@@ -6,9 +6,9 @@ This file documents the two TreeTime commands used for the time-scaled phylogeny
 
 The analysis was run with **TreeTime v0.11.4**. Before running the commands, place these three input files in the working directory:
 
-- `Nidia_Staph_saprophyticus_metadata_subset_493_wOut.fas.treefile` — maximum-likelihood tree in Newick format.
-- `Nidia_Staph_saprophyticus_metadata_subset_493_wOut.fas` — sequence alignment.
-- `Nidia_Staph_saprophyticus_TreeTime_metadata.tsv` — tab-delimited metadata.
+- `Staph_saprophyticus_metadata_subset_493_wOut.fas.treefile` — maximum-likelihood tree in Newick format.
+- `Staph_saprophyticus_metadata_subset_493_wOut.fas` — sequence alignment.
+- `Staph_saprophyticus_TreeTime_metadata.tsv` — tab-delimited metadata.
 
 The metadata file must include these columns:
 
@@ -22,9 +22,9 @@ The commands below assume that the TreeTime executable is named `treetime` and i
 
 ```bash
 ./treetime \
-  --tree Nidia_Staph_saprophyticus_metadata_subset_493_wOut.fas.treefile \
-  --dates Nidia_Staph_saprophyticus_TreeTime_metadata.tsv \
-  --aln Nidia_Staph_saprophyticus_metadata_subset_493_wOut.fas \
+  --tree Staph_saprophyticus_metadata_subset_493_wOut.fas.treefile \
+  --dates Staph_saprophyticus_TreeTime_metadata.tsv \
+  --aln Staph_saprophyticus_metadata_subset_493_wOut.fas \
   --name-column name \
   --date-column date \
   --clock-rate 0.0001916 \
@@ -48,7 +48,7 @@ Run this command after the time-scaled tree has been generated:
 ```bash
 ./treetime mugration \
   --tree TreeTime_Staph_saprophyticus/fixed_clock_1916_wCoalescent_joint/timetree.nexus \
-  --states Nidia_Staph_saprophyticus_TreeTime_metadata.tsv \
+  --states Staph_saprophyticus_TreeTime_metadata.tsv \
   --name-column name \
   --attribute System \
   --confidence \
