@@ -7,7 +7,7 @@ This file documents the two TreeTime commands used for the time-scaled phylogeny
 The analysis was run with **TreeTime v0.11.4**. Before running the commands, place these three input files in the working directory:
 
 - `Staph_saprophyticus_metadata_subset_493_wOut.fas.treefile` — maximum-likelihood tree in Newick format.
-- `Staph_saprophyticus_metadata_subset_493_wOut.fas` — sequence alignment.
+- `Staph_saprophyticus_metadata_subset_493_wOut.fas` — sequence alignment (needs to be unzipped).
 - `Staph_saprophyticus_TreeTime_metadata.tsv` — tab-delimited metadata.
 
 The metadata file must include these columns:
