@@ -43,7 +43,7 @@ Our analysis is distributed into four major parts:
 
 Here we have the overview of our workflow:
 
-![Workflow Overview](assets/workflow_overview.png)
+![Workflow Overview](Workflow.png)
 
 ### Results:
 By integrating closed hybrid assembly with population-scale comparative genomics across 584 quality-controlled *S. saprophyticus* genomes, we resolved the exact structural basis of dual methicillin and high-level mupirocin resistance in spaceflight isolate `F11_3S_D3_EB2`. Replicon-level partitioning revealed that these two resistance phenotypes are compartmentalized onto distinct genetic elements: methicillin resistance is encoded chromosomally within an intact Class A *mec* operon (`mecI–mecR1–mecA`) associated with a `ccrA5B5` recombinase complex and flanked by `IS431`/`IS257` insertion sequences, whereas high-level mupirocin resistance (`mupA`) is carried independently on a closed `18,267-bp` extrachromosomal plasmid (`AA098`). Comparative plasmid alignment demonstrated extensive sequence and structural conservation between the ISS `AA098` plasmid and a `20,477-bp` `mupA`-harboring plasmid contig (`JARZKI010000014.1`) from terrestrial clinical strain `1610592`, pointing to convergent acquisition of mobile mupirocin resistance across distinct lineages. Furthermore, time-calibrated phylodynamic inference demonstrated that ISS *S. saprophyticus* populations stem from multiple independent Earth-to-ISS introduction events rather than single-clone persistence, with no evidence of ISS-to-Earth back-transfer.
