@@ -1,0 +1,10 @@
+data/
+results/
+*.fna
+*.fasta
+*.fastq*
+*.nhr
+*.nin
+*.nsq
+__pycache__/
+.DS_Store

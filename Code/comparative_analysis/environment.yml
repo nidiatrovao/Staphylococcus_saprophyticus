@@ -1,0 +1,24 @@
+name: ssap_resistome
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python=3.10
+  - biopython=1.83
+  - pandas=2.2.1
+  - numpy=1.26.4
+  - ncbi-datasets-cli=16.12.1
+  - quast=5.2.0
+  - checkm2=1.0.1
+  - ncbi-amrfinderplus=3.12.8
+  - mob_suite=3.1.9
+  - prokka=1.14.6
+  - blast=2.15.0
+  - bakta=1.12.2
+  - mafft=7.525
+  - r-base=4.3.2
+  - r-ggplot2=3.5.0
+  - r-ggdist=3.3.2
+  - r-dplyr=1.1.4
+  - r-readr=2.1.5
